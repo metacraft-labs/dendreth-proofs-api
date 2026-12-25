@@ -18,7 +18,7 @@
     "@lodestar/api": "^1.21.0",
     "@lodestar/config": "^1.21.0",
     "@lodestar/types": "^1.21.0",
-    "axios": "^1.6.8",
+    "axios": "^1.22.0",
     "dotenv": "^16.4.5",
     "fastify": "^4.26.2",
     "node-fetch": "^3.3.2",
